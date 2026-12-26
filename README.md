@@ -78,8 +78,8 @@ baik pada dataset ini, tetapi belum cukup untuk dipakai di lapangan tanpa uji pa
 sesi rekaman lain.
 
 ## Keterbatasan
-- Data tampaknya berasal dari satu rangkaian pengukuran. Hasil yang hampir sempurna bisa jadi
-  ikut mengenali ciri perekaman. Perlu diuji dengan mesin atau sesi rekaman lain.
+- Hasil yang hampir sempurna bisa jadi
+  ikut mengenali ciri perekaman, sehingga perlu diuji dengan mesin atau sesi rekaman lain.
 - Skor model bukan probabilitas yang terkalibrasi.
 - Model selalu memilih salah satu dari 8 kelas, termasuk untuk jenis kerusakan baru.
 - Nama file asli (`preprocess_Reading*.dat`) mengisyaratkan data mungkin sudah diproses sebelumnya.
