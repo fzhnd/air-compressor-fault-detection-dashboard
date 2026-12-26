@@ -1,7 +1,5 @@
 # Deteksi Kerusakan Kompresor Udara dari Sinyal Suara/Getaran
 
-Klasifikasi 8 kondisi kompresor memakai pemrosesan sinyal, XGBoost, dan dashboard Streamlit.
-
 ## Masalah
 Kerusakan kompresor (bearing, katup, piston, dan lain-lain) yang terlambat diketahui dapat
 menyebabkan mesin berhenti mendadak dan biaya perbaikan lebih besar. Pemeriksaan manual
